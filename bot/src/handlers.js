@@ -207,4 +207,11 @@ function formatPeriodLabel(start, end) {
     return `с ${fmt(start)} по ${fmt(end)}`;
 }
 
-module.exports = { registerHandlers };
+module.exports = {
+    registerHandlers,
+    // exported for tests
+    extractContent,
+    resolvePeriodStart,
+    parsePeriodArg,
+    formatPeriodLabel,
+};

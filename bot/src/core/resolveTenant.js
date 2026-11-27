@@ -73,4 +73,4 @@ function invalidateTenantCache(chatId) {
     cache.delete(chatId);
 }
 
-module.exports = { resolveTenant, invalidateTenantCache };
+module.exports = { resolveTenant, invalidateTenantCache, mergeFeatures };
